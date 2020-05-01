@@ -32,4 +32,4 @@ Non abbiamo ricevuto nessun finanziamento. Usiamo semplicemente le risorse grati
 ## Segnalazioni
 
 ### Come posso riportare delle segnalazioni relative a questo progetto?
-Simply [post on issue](https://github.com/ioconto/issues) on this GitHub repository.
+Puoi semplicemente [creare una issue](https://github.com/ioconto/issues) in questo repository su GitHub.
