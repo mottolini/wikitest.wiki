@@ -1,6 +1,6 @@
 # FAQ
 
-Our basic FAQ covers standard questions and answers that you may have. Invece per questioni meno comuni, per favore visita il nosto **[FAQ esteso](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Extended-FAQ)**.
+La nostra FAQ covers standard questions and answers that you may have. Invece per questioni meno comuni, per favore visita il nosto **[FAQ esteso](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Extended-FAQ)**.
 
 # Tabella dei contenuti
 
