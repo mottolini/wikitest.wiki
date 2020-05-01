@@ -27,3 +27,8 @@ We are a group of individuals, mainly professionals from communication and tech 
 We don't have any funding. We are simply using free Internet resources and our own spare time.
 
 ---
+
+## Issues
+
+### How can I report issues related to this project?
+Simply [post on issue](https://github.com/ioconto/issues) on this GitHub repository.
