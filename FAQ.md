@@ -1,6 +1,6 @@
 # FAQ
 
-Our FAQ covers standard questions and answers that you may have..
+Our FAQ covers standard questions and answers that you may have.
 
 # Table of contents
 

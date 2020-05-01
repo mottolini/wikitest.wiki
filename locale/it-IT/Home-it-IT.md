@@ -1,13 +1,14 @@
-# Homepage ITA BY ME!!!!
+# ioConto
 
-Benvenuto alla wiki di ASF. La wiki è un aiuto online che copre diversi argomenti, come domande frequenti, possibili problemi, utilizzo, configurazione e molti altri. Questo è ciò che dovresti seguire se vuoi imparare come funziona ASF, specialmente come installarlo, configurarlo ed usarlo.
+In Italia e nel Mondo abbiamo di fronte un futuro incerto. Perché questo futuro possa essere indirizzato in senso positivo, è necessario che si prendano ora decisioni basate sulla analisi di dati completi, verificati e che siano stati raccolti in modo omogeneo relativamente alla diffusione delle infezioni, ospedalizzazioni e decessi causati dal virus SARS-Cov-2. IoConto vuole fornire, a tutti gli enti e anche a singoli individui, un sistema semplice da usare, efficiente, pubblico per raccogliere i dati, normalizzarli e distribuirli a chiunque ne abbia bisogno al fine di disegnare scenari, prendere decisioni oculate e informare. 
+Uniti ce la faremo.
 
-Puoi cambiare la lingua della wiki aggiungendo la stringa `locale` ad ogni pagina visitata. Ad esempio, invece di visitare **[Home](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home)**, puoi visitare **[Home-it-IT](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-ru-RU)** che contiene l'homepage tradotta in italiano (se stai leggendo questo, è grazie ad esso). Le lingue che sono tradotte dalla nostra comunità al 90% o di più saranno disponibili anche sulla nostra barra laterale della wiki (a destra) per un facile accesso.
+## Sito Web
+Il sito web di ioConto dove consultare i dati che abbiamo raccolto si trova a **[https://ioconto.org](https://ioconto.org)**
+Il codice sorgente del sito e del software che usiamo per organizzare i dati che raccogliamo si trova nel nostro **[repository pubblico su GitHub](https://github.com/ioconto-org/website)**
 
-Tutte le pagine della wiki si applicano sempre **[all'ultima release di ASF](https://github.com/JustArchiNET/ArchiSteamFarm/releases)**, a meno che non sia dichiarato diversamente (come "V2"). Se desideri vedere una pagina della wiki di una data precedente (ad esempio per una versione di ASF più vecchia), utilizza le **[revisioni](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/_history)** che sono disponibili in cima ad ogni pagina, e scegli una data appropriata per la tua versione di ASF. Manteniamo tutte le pagini disponibili per la versione attuale, così come quelle per le precedenti versioni importanti di ASF.
+## Open data
+I dati che abbiamo raccolto e organizzato si trovano nel nostro [repository pubblico su GitHub](https://github.com/ioconto/covid19)**
 
-Se sei un nuovo utente, ti suggeriamo di iniziare dalla guida per la **[configurazione](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Setting-up)**. Puoi trovare tutte le pagine rilevanti della wiki sulla barra laterale presente al lato destro dello schermo. Ti suggeriamo di partire dall'alto, ma sentiti libero di leggere tutto quello che sembra essere molto interessante per te, non ci sono limiti sulla conoscenza di ASF.
-
-Se hai bisogno di ulteriore aiuto, per favore consulta i nostri **[canali di supporto](https://github.com/JustArchiNET/ArchiSteamFarm/blob/master/SUPPORT.md)**, che puoi usare per tutte le domande e difficoltà tecniche.
-
-La pagina dei **[problemi](https://github.com/JustArchiNET/ArchiSteamFarm/issues)** di GitHub viene usata per lo sviluppo di ASF, specialmente per i bug e i miglioramenti. Abbiamo una politica molto stretta in merito, e siccome Github **non** è un canale di supporto generale, dedicato esclusivamente allo sviluppo di ASF, non risponderemo a problemi comuni di ASF qui, siccome abbiamo dei **[canali di supporto](https://github.com/JustArchiNET/ArchiSteamFarm/blob/master/SUPPORT.md)** dedicati per questo. Se non sei sicuro di sapere se il tuo problema è legato allo sviluppo di ASF o no, ti consigliamo di usare un canale di supporto. Le issues di GitHub non valide saranno chiuse immediatamente e non riceveranno risposta.
+## Fonti dei dati
+Al momento utilizziamo dati provenienti dall'Istat, dall'ANPR e da due quotidiani locali, l'Eco di Bergamo e BresciaToday. Sono presenti e indicate nel dettaglio nel nostro [repository pubblico su GitHub](https://github.com/ioconto/covid19-sources)**
