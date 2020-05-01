@@ -8,7 +8,7 @@ Il sito web di ioConto dove consultare i dati che abbiamo raccolto si trova a **
 Il codice sorgente del sito e del software che usiamo per organizzare i dati che raccogliamo si trova nel nostro **[repository pubblico su GitHub](https://github.com/ioconto-org/website)**
 
 ## Open data
-I dati che abbiamo raccolto e organizzato si trovano nel nostro [repository pubblico su GitHub](https://github.com/ioconto/covid19)**
+I dati che abbiamo raccolto e organizzato si trovano nel nostro **[repository pubblico su GitHub](https://github.com/ioconto/covid19)**
 
 ## Fonti dei dati
-Al momento utilizziamo dati provenienti dall'Istat, dall'ANPR e da due quotidiani locali, l'Eco di Bergamo e BresciaToday. Sono presenti e indicate nel dettaglio nel nostro [repository pubblico su GitHub](https://github.com/ioconto/covid19-sources)**
+Al momento utilizziamo dati provenienti dall'Istat, dall'ANPR e da due quotidiani locali, l'Eco di Bergamo e BresciaToday. Sono indicati nel dettaglio nel nostro **[repository pubblico su GitHub](https://github.com/ioconto/covid19-sources)**

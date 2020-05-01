@@ -6,4 +6,5 @@
 ## Principale
 
 * **[Home](https://github.com/mottolini/wikitest/wiki/Home-it-IT)**
+* **[Chi Siamo](https://github.com/mottolini/wikitest/wiki/Who-We-Are-it-IT)**
 * **[FAQ](https://github.com/mottolini/wikitest/wiki/FAQ-it-IT)**
