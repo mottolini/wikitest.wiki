@@ -1,1 +1,1 @@
-ioConto - copyright
+[ioConto.org](https://www.ioconto.org) - Open data for Covid19 outbreak
